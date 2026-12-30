@@ -3,7 +3,7 @@
 An end-to-end data analytics project analyzing retail sales performance, customer trends, and category/regional profitability using **MySQL** for data processing and **Power BI Desktop** for interactive visualization.
 
 ## Dashboard Preview
-![Dashboard Preview](dashboard.png)
+![Dashboard Preview](dashboard.PNG)
 
 ## Tools & Technologies
 - **Database & Querying:** MySQL (`superstore_db`)
